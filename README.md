@@ -1,7 +1,7 @@
 # SSED ESE Set B: Online Food Ordering System on Kubernetes
 
-**Name:** [Aapka poora naam]
-**Roll Number:** [Aapka university roll number]
+**Name:** Ravi Kishan
+**Roll Number:** 202401100400154
 **GitHub Fork:** https://github.com/RAVI-KISHAN-ui/SSED-ESE-Set-B
 
 ## Docker Images
